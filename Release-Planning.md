@@ -1,13 +1,30 @@
 # To-Do for Project Part 4:
 ## Use Cases:
-* Create New Habit
-* View Habit Details
-* Delete Habit
-* Edit Habit
-* Create Habit Event
-* Delete Habit Event
-* View Habit Event Details
-* Edit Habit Event Details
+* ### Create New Habit
+  + Participating Actors: User
+  + Goal: User creates a new habit with a title, reason, and date to start.
+  + Trigger: User taps 'create new habit' button
+  + Precondition: User knows desired title, reason, and date.
+  + Postcondition: On success, a new habit is created.
+* ### View Habit Details
+  + Participating Actors: User
+  + Goal: User views a specified habit's title, reason, date to start, and any other values related to that habit.
+  + Trigger: User taps a 'view habit' button associated with the specified habit.
+  + Precondition: User selects a specific habit to view
+  + Postcondition: On success, the user is presented with a detailed detailed overview of the specified habit's values.jj
+* ### Delete Habit
+  + Participating Actors: User
+  + Goal: User deletes a specified habit.
+  + Trigger: User taps 'delete' button associated with the specified habit.
+  + Precondition: User knows which habit they want to delete.
+  + Postcondition: On success, the specified habit is deleted.
+* ### Edit Habit
+* ### Create Habit Event
+* ### Delete Habit Event
+* ### View Habit Event Details
+* ### Edit Habit Event Details
+* ### View list of habits
+* ### View habit history
 
 ## User Stories:
 * As a participant, I want to add a new type of habit, giving it a brief title, reason, and date to start.
