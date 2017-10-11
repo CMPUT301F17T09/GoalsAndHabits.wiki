@@ -16,8 +16,9 @@
 * As a participant, I want to delete a habit of mine.
 * As a participant, I want to edit the details of a habit of mine.
 * As a participant, I want a habit to have a plan for what days of the week it should regularly occur.
-* As a participant, I want to add a habit event to my habit history when I have done a habit as planned.
 * As a participant, I want to see what habits I need to do today
+* As a participant, I want to add a habit event to my habit history when I have done a habit as planned.
+* As a participant, I want a habit event to have an optional comment of no more than 20 characters.
 * As a participant, I want to view a given habit event and all its available details.
 * As a participant, I want to edit the details of a habit event of mine.
 * As a participant, I want to delete a habit event of mine.
@@ -29,8 +30,6 @@
 
 ## User Stories:
 * As a participant, I want for each habit type, a visual and statistical habit status indicator to show how closely I am following its plan.
-* As a participant, I want a habit event to have an optional comment of no more than 20 characters.
-* As a participant, I want a habit event to have an optional photograph to record what happened.
 * As a participant, I want a habit event to have an optional photograph to record what happened.
 * As a system administrator, I want the storage for each photographic image to be under 65536 bytes.
 * As a participant, I want to be uniquely identifiable.
