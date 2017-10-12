@@ -11,10 +11,9 @@
 |**User**| A user is a person who uses GoalsAndHabits app and services. Each user has a personal profile and is uniquely identifiable. see [User](https://en.wikipedia.org/wiki/User_(computing))|
 |**Username**| also commonly known as "user name", "login name", "handle". A username is a how a user is identified in GoalsAndHabits.|
 
-Test1# **Test1**
 
 
-test2
+
 ***
 test3
 
