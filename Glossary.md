@@ -1,4 +1,6 @@
-| Terms | Definition  |
+# Below are a list of some GoalsAndHabits specific terms we use
+***
+| | |
 | :--- |:---|
 |**Follow**| by following another user, you can view her/his activities.|
 |**Habit**| Each habit has a title, a reason, the start date and plans for this habit. Users can track, encourage and share habits. Examples of habits include "write a joke", "eat breakfast", "exercise dog", "call family", "finished assignments before due day" and "no car accident".|
@@ -7,11 +9,11 @@
 |**Profile**|    | 
 |**Share**|   |
 |**User**| A user is a person who uses GoalsAndHabits app and services. Each user has a personal profile and is uniquely identifiable. see [User](https://en.wikipedia.org/wiki/User_(computing))|
-|**username**| also commonly known as "user name", "login name", "handle". A username is a how a user is identified in GoalsAndHabits.|
+|**Username**| also commonly known as "user name", "login name", "handle". A username is a how a user is identified in GoalsAndHabits.|
+
+Test1# **Test1**
 
 
-test1
----
 test2
 ***
 test3
