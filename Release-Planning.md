@@ -16,6 +16,7 @@
 * As a participant, I want to edit the details of a habit event of mine.
 * As a participant, I want to delete a habit event of mine.
 * As a participant, I want to view as a list my habit history, sorted in reverse chronological order (most recent coming first).
+* As a participant, I want to be uniquely identifiable.
 ### Part 4 due November 13th
   Remaining time up until due-date should be used for testing and bugfixing
 
@@ -64,6 +65,7 @@
   + Participating Actors: User
 * ### View habit history
   + Participating Actors: User
+* ### Create unique identifier (profile)
 
 # To-Do for Project Part 5:
 ## User Stories:
@@ -71,7 +73,6 @@
 * As a participant, I want for each habit type, a visual and statistical habit status indicator to show how closely I am following its plan.
 * As a participant, I want a habit event to have an optional photograph to record what happened.
 * As a system administrator, I want the storage for each photographic image to be under 65536 bytes.
-* As a participant, I want to be uniquely identifiable.
 * As a participant, I want to filter my habit history list to show only a particular type of habit.
 * As a participant, I want to filter my habit history list to show only habit events whose comment text contains a given word.
 * As a participant, I want to ask another participant to follow the statuses of all their habits, and follow for each of their habits, its most recent event.
@@ -89,7 +90,6 @@
 ## Use Cases:
 * Check habit status
 * Add photograph to habit event
-* Create unique identifier (profile)
 * Filter habit history
 * Request to follow
 * Grant request to follow
