@@ -27,7 +27,9 @@ please see [License](https://github.com/CMPUT301F17T09/GoalsAndHabits/blob/maste
 
 ***
 ## Some Related Apps
-|[Sobriety Counter](https://play.google.com/store/apps/details?id=com.despdev.quitzilla&hl=en)| An app that tracks bad habits |
+|App Name| |
 |:---|:---|
+|[Sobriety Counter](https://play.google.com/store/apps/details?id=com.despdev.quitzilla&hl=en)| An app that tracks bad habits |
+
 |[Foursquare Swarm](https://play.google.com/store/apps/details?id=com.foursquare.robin&hl=en)| Swarm allows users to share locations with other users. A spin-off of the original Foursquare app |
 
