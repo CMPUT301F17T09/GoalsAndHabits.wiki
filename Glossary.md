@@ -10,7 +10,7 @@
 |**Habit**| Each habit has a title, a reason, start date, and **Plan**. Title must be no more than 20 characters and reason must be no more than 30 characters. Habit can have optional **Comment**, **Photo**, and **Location**. Users can track, encourage and share habits. Examples of habits include "write a joke", "eat breakfast", "exercise dog", "call family", "finished assignments before due day" and "no car accident".|
 |**History**| History is a list of a user's habits that are done as planned. A user can filter habit history to show only habits with given ##Comment## keyword. Habits are sorted in Most Recent First order(most recent habit coming first, then the second recent one, and so on)|
 |**Location**| See **Geolocation**|
-|**Map**| A map is a diagram that represents an area. GoalsAndHabits uses an integrated map to display the locations of habits. A user can display locations of her/his own habits or habits of people s/he follows, or both!|
+|**Map**| A map is a diagram that represents an area. GoalsAndHabits uses an integrated map to display the locations of habits. A user can display locations of her/his own habits or habits of people s/he follows, or both! Map is greyed out when user is offline|
 |**Photo**| A photo is an optional image that user chooses to share, the size limit is 65536 bytes( 65.5 kb). | 
 |**Plan**| The plan of a habit shows what days of the week it should regularly occur.| 
 |**Profile**| Your profile shows information you choose to share.|
