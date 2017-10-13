@@ -80,7 +80,7 @@
 | Trigger | User clicks on an edit button associated with the event they would like to change. |
 | Precondition | A habit event has been saved to the user's history and they have selected an event to change. |
 | Postcondition | On success, the values of the habit event are updated to the newly specified values. |
-.
+
 | UC 02.05.01 |  |
 |---|---|
 | Name | AddPhotoHabitEvent |
@@ -212,7 +212,7 @@
 | Precondition | User should be following some users with habits that have locations. |
 | Postcondition | On success, a map displaying the locations of all the habits from the people the user is following is shown. The locations of the followed people appear as a different color. |
 
-| UC 06.03.01 |  |
+| UC 06.04.01 |  |
 |---|---|
 | Name | HighlightNearbyHabitEvents |
 | Participating Actors | User |
