@@ -13,6 +13,7 @@
 |**Map**| A map is a diagram that represents an area. GoalsAndHabits uses an integrated map to display the locations of habits. A user can display locations of her/his own habits or habits of people s/he follows, or both!|
 |**Photo**| A photo is an optional image that user chooses to share, the size limit is 65536 bytes( 65.5 kb). | 
 |**Plan**| The plan of a habit shows what days of the week it should regularly occur.| 
+|**Profile**| Your profile shows information you choose to share.|
 |**Share**| A user can allow followers to see her/his habits by sharing with them.|
 |**User**| A user is a person who uses GoalsAndHabits app and services. Each user has a personal profile and is uniquely identifiable. see [User](https://en.wikipedia.org/wiki/User_(computing))|
 |**Username**| also commonly known as "user name", "login name", "handle". A username is a how a user is identified in GoalsAndHabits.|
