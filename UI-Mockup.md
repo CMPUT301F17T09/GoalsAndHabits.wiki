@@ -1,1 +1,1 @@
-![UI Mockup](https://CMPUT301F17T09/GoalsAndHabits/tree/chiasson/UI_Mockup.png)
+![UI Mockup](https://github.com/CMPUT301F17T09/GoalsAndHabits/tree/chiasson/UI_Mockup.png)
