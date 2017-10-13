@@ -92,6 +92,23 @@
 | Postcondition |  |
 
 ## Profile:
+| UC 04.01.01 |  |
+|---|---|
+| Name | ProfileSignup |
+| Participating Actors | User |
+| Goal |  |
+| Trigger |  |
+| Precondition |  |
+| Postcondition |  |
+
+| UC 04.02.01 |  |
+|---|---|
+| Name | ProfileLogin |
+| Participating Actors | User |
+| Goal |  |
+| Trigger |  |
+| Precondition |  |
+| Postcondition |  |
 
 ## Habit Following and Sharing:
 
