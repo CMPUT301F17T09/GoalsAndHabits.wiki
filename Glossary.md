@@ -3,8 +3,11 @@
 | | |
 | :--- |:---|
 |**Follow**| by following another user, you can view her/his activities.|
+|**Geolocation**| [Geolocation](https://en.oxforddictionaries.com/definition/geolocation) is the current geographical location of a user. User has the option to attach her/his current location to a habit. You need to give permission in order to let your phone find location for you.|
 |**Habit**| Each habit has a title, a reason, the start date and plans for this habit. Users can track, encourage and share habits. Examples of habits include "write a joke", "eat breakfast", "exercise dog", "call family", "finished assignments before due day" and "no car accident".|
 |**History**| History is a list of a user's habits, habits are sorted in Most Recent First order(most recent habit coming first, then the second recent one, and so on)|
+|**Location**| See **Geolocation**|
+|**Maps**||
 |**Photo**| A photo is an optional image that user chooses to share, the size limit is 65536 bytes( 65.5 kb) | 
 |**Profile**|    | 
 |**Share**|   |
