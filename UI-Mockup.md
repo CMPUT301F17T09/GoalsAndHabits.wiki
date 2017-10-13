@@ -9,6 +9,7 @@
 # Follow Activity
 ***
 # Map Filters
+## Complete
 ![Map Filters](https://github.com/CMPUT301F17T09/GoalsAndHabits/blob/chiasson/UI_Mockup_MapFilters.png)
 ***
 # Habit History
