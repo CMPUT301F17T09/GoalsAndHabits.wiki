@@ -15,7 +15,7 @@
 | Goal | User views a specified habit's title, reason, date to start, and any other values related to that habit. |
 | Trigger | User taps a 'view/edit habit' button associated with the specified habit. |
 | Precondition | A habit has been created and selected by the User.|
-| Postcondition | On success, the user is presented with a detailed detailed overview of the specified habit's values. |
+| Postcondition | On success, the user is presented with a detailed overview of the specified habit's values. |
 
 | UC 01.03.01 |  |
 |---|---|
@@ -42,7 +42,8 @@
 | Goal | User views a list of their habits for the day. |
 | Trigger | On app start or on menu selection. |
 | Precondition | At least 1 habit has been created and saved. |
-| Postcondition | On success, all habits for the day are displayed in a scrollable list.|
+| Postcondition | On success, all habits for the day are displayed in a scrollable list. 
+On failure, display an empty screen with a message to the user.|
 
 ## Habit Events:
 | UC 02.01.01 |  |
@@ -67,138 +68,166 @@
 |---|---|
 | Name | ViewHabitEventDetails |
 | Participating Actors | User |
-| Goal |  |
-| Trigger |  |
-| Precondition |  |
-| Postcondition |  |
+| Goal | User views a specified habit event's details. |
+| Trigger | User taps on the desired habit event or a button associated to it. |
+| Precondition | A habit event has been saved to the user's history and has been selected by the user |
+| Postcondition | On success, the user is presented with a detailed overview of the selected habit event's values.|
 
 | UC 02.04.01 |  |
 |---|---|
 | Name | EditHabitEvent |
 | Participating Actors | User |
-| Goal |  |
-| Trigger |  |
-| Precondition |  |
-| Postcondition |  |
-
+| Goal | User edits the title, comment, date, and any other value of a habit event. |
+| Trigger | User clicks on an edit button associated with the event they would like to change. |
+| Precondition | A habit event has been saved to the user's history and they have selected an event to change. |
+| Postcondition | On success, the values of the habit event are updated to the newly specified values. |
+.
 | UC 02.05.01 |  |
 |---|---|
 | Name | AddPhotoHabitEvent |
 | Participating Actors | User |
-| Goal |  |
-| Trigger |  |
-| Precondition |  |
-| Postcondition |  |
+| Goal | User should be able to attach a photo to their habit event. |
+| Trigger | When creating a new habit event a prompt/button should appear so the user can add an optional picture. Should occur when the user edits the habit event as well.|
+| Precondition | A habit has been completed and the user wishes to add the event to their history. |
+| Postcondition | On success, a photo is taken using the camera or from the phone's library and it is saved to the specified habit event. |
 
 ## Habit History:
 | UC 03.01.01 |  |
 |---|---|
 | Name | ViewHabitHistory |
 | Participating Actors | User |
-| Goal |  |
-| Trigger |  |
-| Precondition |  |
-| Postcondition |  |
+| Goal | User should be able to view a list of their habit history in reverse chronological order (newest first). |
+| Trigger | User clicks on a menu button that is associated with their history. |
+| Precondition | User has had some habits occur. |
+| Postcondition | On success, a scrollable list of all their previous habits is displayed. On failure, display an empty screen with a message to the user. |
 
 | UC 03.02.01 |  |
 |---|---|
 | Name | FilterHabitHistory |
 | Participating Actors | User |
-| Goal |  |
-| Trigger |  |
-| Precondition |  |
-| Postcondition |  |
+| Goal | User should be able to filter the list of their habit history with some keywords. |
+| Trigger | A search bar should be filled with the keyword to filter by and a drop down menu should select what to filter through (title, comment, etc.). The User should have to click a button to initiate the search. |
+| Precondition | The User has navigated to the screen displaying their habit history. |
+| Postcondition | On success, only the habits matching the search terms should be displayed in a list to the user. On failure, display an empty screen with a message to the user. |
 
 ## Profile:
 | UC 04.01.01 |  |
 |---|---|
 | Name | ProfileSignup |
 | Participating Actors | User |
-| Goal |  |
-| Trigger |  |
-| Precondition |  |
-| Postcondition |  |
+| Goal | User should be able to create a unique profile with a unique profile name. |
+| Trigger | On first start of app, or on click of sign-up button. |
+| Precondition | User has an email address not already linked to an account as well as a password and unique username. |
+| Postcondition | On success, a unique profile is made for the user. |
 
 | UC 04.02.01 |  |
 |---|---|
 | Name | ProfileLogin |
 | Participating Actors | User |
-| Goal |  |
-| Trigger |  |
-| Precondition |  |
-| Postcondition |  |
+| Goal | User should be log in to their unique account. |
+| Trigger | On app start or click of log-in button. |
+| Precondition | User should have a profile set-up and should not be currently signed into any profile. |
+| Postcondition | On success, user should be logged in to their profile. |
+
+| UC 04.03.01 |  |
+|---|---|
+| Name | ProfileView |
+| Participating Actors | User |
+| Goal | User should be able to view the details of their own profile and the profile of others. |
+| Trigger | On click of view profile button. |
+| Precondition | User should have a profile set-up or be selecting a profile that is already set up. |
+| Postcondition | On success, the details of the profile should be displayed. |
+
+| UC 04.04.01 |  |
+|---|---|
+| Name | ProfileEdit |
+| Participating Actors | User |
+| Goal | User should be able to edit the details of their account. |
+| Trigger | On click of edit profile button. |
+| Precondition | User should have a profile set-up and should know what they want to change. |
+| Postcondition | On success, the new profile details should be saved. |
 
 ## Habit Following and Sharing:
+
 | UC 05.01.01 |  |
 |---|---|
-| Name | RequestFollow |
+| Name | ProfileSearch |
 | Participating Actors | User A, User B |
-| Goal |  |
-| Trigger |  |
-| Precondition |  |
-| Postcondition |  |
+| Goal | User A should be to search for User B. |
+| Trigger | User A clicks on a profile search button and inputs a keyword to search for User B. |
+| Precondition | User A has a profile already set up.|
+| Postcondition | On success, returns a list of profiles associated with the keyword. On failure, returns an empty screen and message to the user. |
 
 | UC 05.02.01 |  |
 |---|---|
-| Name | GrantFollowRequest |
+| Name | RequestFollow |
 | Participating Actors | User A, User B |
-| Goal |  |
-| Trigger |  |
-| Precondition |  |
-| Postcondition |  |
+| Goal | User A should be able to send a follow request to User B. |
+| Trigger | User A clicks on a send request button and enters in User B's username. They may also click on a follow request button associated with User B's username. |
+| Precondition | User A and B should have profiles already established. |
+| Postcondition | User B should receive a follow request from User A. This should appear as a notification to User B and appear in their profile for accepting. |
 
 | UC 05.03.01 |  |
 |---|---|
-| Name | ViewFollowers |
-| Participating Actors | User |
-| Goal |  |
-| Trigger |  |
-| Precondition |  |
-| Postcondition |  |
+| Name | GrantFollowRequest |
+| Participating Actors | User A, User B |
+| Goal | User A should be able to accept a follow request from User B. |
+| Trigger | User A clicks on 'OK' button in request dialog. |
+| Precondition | User A and B should have profiles already established, and User B should have sent a request to User A. |
+| Postcondition | User B should be added to User A's followers. User B should be now be able to view the statuses of User A's Habits. |
 
 | UC 05.04.01 |  |
 |---|---|
 | Name | ViewFollowing |
 | Participating Actors | User |
-| Goal |  |
-| Trigger |  |
-| Precondition |  |
-| Postcondition |  |
+| Goal | User should be able to view a list of the habits from all of the people they follow. |
+| Trigger | On menu selection. |
+| Precondition | User is following another User. |
+| Postcondition | On success, displays a list of habits from followed users ordered by participant identifier then habit title. On failure, display an empty screen with a message to the user. |
 
 ## Geolocation and Maps:
 | UC 06.01.01 |  |
 |---|---|
-| Name | ViewMapHabitEvents |
+| Name | AddLocationHabitEvent |
 | Participating Actors | User |
-| Goal |  |
-| Trigger |  |
-| Precondition |  |
-| Postcondition |  |
+| Goal | User should be able to add their current location to a habit event. |
+| Trigger | Upon creation of a new habit event or editing a habit event. |
+| Precondition | The User must have GPS and location services activated on their phone as well as habit event they wish to update. |
+| Postcondition | The habit event should now list the new location. |
 
 | UC 06.02.01 |  |
 |---|---|
-| Name | HighlightNearbyHabitEvents |
+| Name | ViewMapHabitEvents |
 | Participating Actors | User |
-| Goal |  |
-| Trigger |  |
-| Precondition |  |
-| Postcondition |  |
+| Goal | User should be able to view a Map that displays the locations of their habit events. |
+| Trigger | On menu selection. |
+| Precondition | User should have some habits with a location. |
+| Postcondition | On success, a map displaying the locations of all the user's habit events is displayed. |
 
 | UC 06.03.01 |  |
 |---|---|
-| Name | AddLocationHabitEvent |
+| Name | ViewMapFollowerEvents |
 | Participating Actors | User |
-| Goal |  |
-| Trigger |  |
-| Precondition |  |
-| Postcondition |  |
+| Goal | User should be able to view the locations of habit events from users that they follow. |
+| Trigger | User clicks on display follower locations button from map screen. |
+| Precondition | User should be following some users with habits that have locations. |
+| Postcondition | On success, a map displaying the locations of all the habits from the people the user is following is shown. The locations of the followed people appear as a different color. |
+
+| UC 06.03.01 |  |
+|---|---|
+| Name | HighlightNearbyHabitEvents |
+| Participating Actors | User |
+| Goal | User should be able to display a map showing all events from themselves and users they follow that are in a 5km radius of their current location. |
+| Trigger | User clicks on display nearby events button from map screen. |
+| Precondition | User should have GPS and location services turned on. User should be following some people with habits that have locations. User should have some habits that have locations. |
+| Postcondition | On success, a map displaying a 5km radius from the current location as well as any events inside that radius is displayed. |
 
 ## Offline Behaviour
 | UC 07.01.01 |  |
 |---|---|
 | Name | SynchOfflineChanges |
 | Participating Actors | User |
-| Goal |  |
-| Trigger |  |
-| Precondition |  |
-| Postcondition |  |
+| Goal | User should be able to add/edit/delete habits/events offline and sync them to the server once connection is established.  |
+| Trigger | Connection to the server. |
+| Precondition | A local file containing any offline changes. A server containing some version of the habits/events. |
+| Postcondition | The information on the server is synced up to information in the local file. |
