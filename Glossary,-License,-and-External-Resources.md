@@ -28,7 +28,7 @@ please see [License](https://github.com/CMPUT301F17T09/GoalsAndHabits/blob/maste
 
 ***
 ## External links
-|  Use of [draw.io](https://support.draw.io/display/DO/Draw.io+Online+User+Manual) for UI mockups  |
+|  Use of [draw.io](https://support.draw.io/display/DO/Draw.io+Online+User+Manual) for UI mockups  |  
 |  Use of [Dia](https://en.wikipedia.org/wiki/Dia_(software)) for storyboard  |  
 
 ***
