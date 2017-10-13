@@ -1,3 +1,4 @@
+![See image in doc folder](https://github.com/CMPUT301F17T09/GoalsAndHabits/blob/master/doc/ReleasePlan.PNG)
 # To-Do for Project Part 4:
 ## User Stories:
 ### Should be complete by October 23rd:
