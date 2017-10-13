@@ -1,6 +1,7 @@
 # Menus
 ## Complete
 ![Menus](https://github.com/CMPUT301F17T09/GoalsAndHabits/blob/chiasson/UI_Mockup_menus.png)
+[click here for larger image](https://raw.githubusercontent.com/CMPUT301F17T09/GoalsAndHabits/chiasson/UI_Mockup_menus.png)
 ***
 # Habits and Events
 ## Complete
