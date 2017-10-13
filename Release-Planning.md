@@ -40,15 +40,3 @@
 ### Any additional features and bugfixing should be finished by December 1st
   This allows for time to address any surprises that may occur before due date of December 4th.
 
-## Use Cases:
-* Check habit status
-* Add photograph to habit event
-* Filter habit history
-* Request to follow
-* Grant request to follow
-* Add location to a habit event
-* View map of habit events
-* Highlight nearby habit events
-* Offline add/edit/delete habits
-* Synchronize offline changes
-
