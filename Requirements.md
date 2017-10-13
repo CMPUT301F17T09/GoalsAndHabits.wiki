@@ -14,7 +14,7 @@
 | Participating Actors | User |
 | Goal | User views a specified habit's title, reason, date to start, and any other values related to that habit. |
 | Trigger | User taps a 'view/edit habit' button associated with the specified habit. |
-| Precondition | User selects a specific habit to view |
+| Precondition | A habit has been created and selected by the User.|
 | Postcondition | On success, the user is presented with a detailed detailed overview of the specified habit's values. |
 
 | UC 01.03.01 |  |
@@ -23,7 +23,7 @@
 | Participating Actors | User |
 | Goal | User deletes a specified habit. |
 | Trigger | User taps 'delete' button associated with the specified habit. |
-| Precondition | User knows which habit they want to delete. |
+| Precondition | A habit was created and the User knows which habit they want to delete. |
 | Postcondition | On success, the specified habit is deleted. |
 
 | UC 01.04.01 |  |
@@ -32,17 +32,17 @@
 | Participating Actors | User |
 | Goal | User edits the title, reason, date, or other value of a specified habit. |
 | Trigger | User taps 'view/edit habit' button associated with the specified habit, then taps an edit button associated with the specific value of the habit they wish to change. |
-| Precondition | User selects a specific habit to edit |
+| Precondition | A habit has been created and the User knows which values to change. |
 | Postcondition | On success, the value the user selected is changed and saved. |
 
 | UC 01.05.01 |  |
 |---|---|
 | Name | ViewHabitList |
 | Participating Actors | User |
-| Goal |  |
-| Trigger |  |
-| Precondition |  |
-| Postcondition |  |
+| Goal | User views a list of their habits for the day. |
+| Trigger | On app start or on menu selection. |
+| Precondition | At least 1 habit has been created and saved. |
+| Postcondition | On success, all habits for the day are displayed in a scrollable list.|
 
 ## Habit Events:
 | UC 02.01.01 |  |
