@@ -81,10 +81,28 @@
 | Precondition |  |
 | Postcondition |  |
 
+| UC 02.05.01 |  |
+|---|---|
+| Name | AddPhotoHabitEvent |
+| Participating Actors | User |
+| Goal |  |
+| Trigger |  |
+| Precondition |  |
+| Postcondition |  |
+
 ## Habit History:
 | UC 03.01.01 |  |
 |---|---|
 | Name | ViewHabitHistory |
+| Participating Actors | User |
+| Goal |  |
+| Trigger |  |
+| Precondition |  |
+| Postcondition |  |
+
+| UC 03.02.01 |  |
+|---|---|
+| Name | FilterHabitHistory |
 | Participating Actors | User |
 | Goal |  |
 | Trigger |  |
@@ -111,7 +129,76 @@
 | Postcondition |  |
 
 ## Habit Following and Sharing:
+| UC 05.01.01 |  |
+|---|---|
+| Name | RequestFollow |
+| Participating Actors | User A, User B |
+| Goal |  |
+| Trigger |  |
+| Precondition |  |
+| Postcondition |  |
+
+| UC 05.02.01 |  |
+|---|---|
+| Name | GrantFollowRequest |
+| Participating Actors | User A, User B |
+| Goal |  |
+| Trigger |  |
+| Precondition |  |
+| Postcondition |  |
+
+| UC 05.03.01 |  |
+|---|---|
+| Name | ViewFollowers |
+| Participating Actors | User |
+| Goal |  |
+| Trigger |  |
+| Precondition |  |
+| Postcondition |  |
+
+| UC 05.04.01 |  |
+|---|---|
+| Name | ViewFollowing |
+| Participating Actors | User |
+| Goal |  |
+| Trigger |  |
+| Precondition |  |
+| Postcondition |  |
 
 ## Geolocation and Maps:
+| UC 06.01.01 |  |
+|---|---|
+| Name | ViewMapHabitEvents |
+| Participating Actors | User |
+| Goal |  |
+| Trigger |  |
+| Precondition |  |
+| Postcondition |  |
+
+| UC 06.02.01 |  |
+|---|---|
+| Name | HighlightNearbyHabitEvents |
+| Participating Actors | User |
+| Goal |  |
+| Trigger |  |
+| Precondition |  |
+| Postcondition |  |
+
+| UC 06.03.01 |  |
+|---|---|
+| Name | AddLocationHabitEvent |
+| Participating Actors | User |
+| Goal |  |
+| Trigger |  |
+| Precondition |  |
+| Postcondition |  |
 
 ## Offline Behaviour
+| UC 07.01.01 |  |
+|---|---|
+| Name | SynchOfflineChanges |
+| Participating Actors | User |
+| Goal |  |
+| Trigger |  |
+| Precondition |  |
+| Postcondition |  |
