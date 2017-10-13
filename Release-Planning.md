@@ -20,53 +20,6 @@
 ### Part 4 due November 13th
   Remaining time up until due-date should be used for testing and bugfixing
 
-## Use Cases:
-* ### Create New Habit
-  + Participating Actors: User
-  + Goal: User creates a new habit with a title, reason, and date to start.
-  + Trigger: User taps 'create new habit' button
-  + Precondition: User knows desired title, reason, and date.
-  + Postcondition: On success, a new habit is created.
-* ### View Habit Details
-  + Participating Actors: User
-  + Goal: User views a specified habit's title, reason, date to start, and any other values related to that habit.
-  + Trigger: User taps a 'view/edit habit' button associated with the specified habit.
-  + Precondition: User selects a specific habit to view
-  + Postcondition: On success, the user is presented with a detailed detailed overview of the specified habit's values.jj
-* ### Delete Habit
-  + Participating Actors: User
-  + Goal: User deletes a specified habit.
-  + Trigger: User taps 'delete' button associated with the specified habit.
-  + Precondition: User knows which habit they want to delete.
-  + Postcondition: On success, the specified habit is deleted.
-* ### Edit Habit
-  + Participating Actors: User
-  + Goal: User edits the title, reason, date, or other value of a specified habit.
-  + Trigger: User taps 'view/edit habit' button associated with the specified habit, then taps an edit button associated with the specific value of the habit they wish to change.
-  + Precondition: User selects a specific habit to edit
-  + Postcondition: On success, the value the user selected is changed and saved.
-* ### Create Habit Event
-  + Participating Actors: User
-  + Goal: A habit event is added to the user's habit history.
-  + Trigger: User taps 'yes' on a confirmation dialogue asking if they'd like this habit to be added to their history.
-  + Precondition: After a user completes a habit they have created, this option becomes available.
-  + Postcondition: On success, a habit event is created and stored in the user's habit history containing the completed habit's title, reason, date completed, optional comment, and any other relevant values.
-* ### Delete Habit Event
-  + Participating Actors: User
-  + Goal: A habit event is deleted from the user's habit history.
-  + Trigger: User taps 'delete' button associated with a specific habit event.
-  + Precondition: User knows the title or date of the habit event they wish to delete.
-  + Postcondition: On success, the specified habit event is removed from the user's habit history.
-* ### View Habit Event Details
-  + Participating Actors: User
-* ### Edit Habit Event Details
-  + Participating Actors: User
-* ### View list of habits
-  + Participating Actors: User
-* ### View habit history
-  + Participating Actors: User
-* ### Create unique identifier (profile)
-
 # To-Do for Project Part 5:
 ## User Stories:
 ### Should be complete by November 20th:
