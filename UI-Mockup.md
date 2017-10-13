@@ -7,6 +7,8 @@
 ![Habits And Events](https://github.com/CMPUT301F17T09/GoalsAndHabits/blob/chiasson/UI_Mockup_HabitsAndEvents.png)
 ***
 # Follow Activity
+## Complete
+![Follow Activity](https://github.com/CMPUT301F17T09/GoalsAndHabits/blob/chiasson/UI_Mockup_FollowActivity.png)
 ***
 # Map Filters
 ## Complete
