@@ -7,7 +7,7 @@
 |**Habit**| Each habit has a title, a reason, the start date and plans for this habit. Users can track, encourage and share habits. Examples of habits include "write a joke", "eat breakfast", "exercise dog", "call family", "finished assignments before due day" and "no car accident".|
 |**History**| History is a list of a user's habits, habits are sorted in Most Recent First order(most recent habit coming first, then the second recent one, and so on)|
 |**Location**| See **Geolocation**|
-|**Maps**||
+|**Map**| An integrated map that display habit locations. A user can display locations of her/his own habits or habits of people s/he follows, or both!|
 |**Photo**| A photo is an optional image that user chooses to share, the size limit is 65536 bytes( 65.5 kb) | 
 |**Profile**|    | 
 |**Share**|   |
