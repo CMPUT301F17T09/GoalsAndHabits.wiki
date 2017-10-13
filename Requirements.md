@@ -8,13 +8,13 @@
 | Precondition | User knows desired title, reason, and date. |
 | Postcondition | On success, a new habit is created |
 
-| UC 01.02.01 |   |
+| UC 01.02.01 |  |
 |---|---|
 | Name | ViewHabitDetails |
 | Participating Actors | User |
 | Goal | User views a specified habit's title, reason, date to start, and any other values related to that habit. |
 | Trigger | User taps a 'view/edit habit' button associated with the specified habit. |
-| Precondition | A habit has been created and selected by the User.|
+| Precondition | A habit has been created and selected by the User. |
 | Postcondition | On success, the user is presented with a detailed overview of the specified habit's values. |
 
 | UC 01.03.01 |  |
@@ -42,8 +42,7 @@
 | Goal | User views a list of their habits for the day. |
 | Trigger | On app start or on menu selection. |
 | Precondition | At least 1 habit has been created and saved. |
-| Postcondition | On success, all habits for the day are displayed in a scrollable list. 
-On failure, display an empty screen with a message to the user.|
+| Postcondition | On success, all habits for the day are displayed in a scrollable list. On failure, display an empty screen with a message to the user.|
 
 ## Habit Events:
 | UC 02.01.01 |  |
@@ -71,7 +70,7 @@ On failure, display an empty screen with a message to the user.|
 | Goal | User views a specified habit event's details. |
 | Trigger | User taps on the desired habit event or a button associated to it. |
 | Precondition | A habit event has been saved to the user's history and has been selected by the user |
-| Postcondition | On success, the user is presented with a detailed overview of the selected habit event's values.|
+| Postcondition | On success, the user is presented with a detailed overview of the selected habit event's values. |
 
 | UC 02.04.01 |  |
 |---|---|
