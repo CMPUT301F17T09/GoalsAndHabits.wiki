@@ -6,6 +6,7 @@
 # Habits and Events
 ## Complete
 ![Habits And Events](https://github.com/CMPUT301F17T09/GoalsAndHabits/blob/chiasson/UI_Mockup_HabitsAndEvents.png)
+[click here for larger image](https://raw.githubusercontent.com/CMPUT301F17T09/GoalsAndHabits/chiasson/UI_Mockup_HabitsAndEvents.png)
 ***
 # Follow Activity
 ## Complete
