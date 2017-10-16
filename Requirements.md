@@ -12,7 +12,7 @@
 | **Basic Flow** | |
 | 1 | App prompts user for new habit information. |
 | 2 | User inputs new habit information. |
-| Exceptions | |
+| **Exceptions** | |
 | 2 | If given inputs are not valid, display error message and re-prompt the user. |
 
 | UC 01.02 |    |
@@ -25,10 +25,10 @@
 | Postcondition | On success, a new weekly plan is created and associated with the selected habit |
 | Extends | UC 01.01 |
 | Related Artifacts | US 01.02.01 |
-| Basic Flow | |
+| **Basic Flow** | |
 | 1 | App prompts User to select days of the week. |
 | 2 | User selects days of the week. |
-| Exceptions | |
+| **Exceptions** | |
 | 2 | If no days are selected, do not update habit item. |
 
 | UC 01.03 |  |
@@ -40,9 +40,9 @@
 | Precondition | A habit has been created and selected by the User. |
 | Postcondition | On success, the user is presented with a detailed overview of the specified habit's values. |
 | Related Artifacts | US 01.03.01|
-| Basic Flow | |
+| **Basic Flow** | |
 | 1 | App displays habit with full details. |
-| Exceptions | |
+| **Exceptions** | |
 | | |
 
 | UC 01.04 |  |
@@ -55,10 +55,10 @@
 | Postcondition | On success, the specified habit is deleted. |
 | Extends | UC 1.03 |
 | Related Artifacts | US 01.05.01 |
-| Basic Flow | |
+| **Basic Flow** | |
 | 1 | App closes habit view if open. |
 | 2 | App notifies User of successful deletion. |
-| Exceptions | |
+| **Exceptions** | |
 | 2 | If delete is not successful, send error message. |
 
 | UC 01.05 |  |
@@ -71,11 +71,11 @@
 | Postcondition | On success, the value the user selected is changed and saved. |
 | Extends | UC 1.03|
 | Related Artifacts | US 01.04.01 |
-| Basic Flow | |
+| **Basic Flow** | |
 | 1 | App prompts user for new information. |
 | 2 | User inputs new information. |
 | 3 | App displays habit with new information. |
-| Exceptions | |
+| **Exceptions** | |
 | 2a | If fields are left unchanged do not update habit. |
 | 2b | If fields are invalid display error message and re-prompt User. |
 
@@ -88,9 +88,9 @@
 | Precondition | At least 1 habit has been created and saved. |
 | Postcondition | On success, all habits for the day are displayed in a scrollable list. On failure, display an empty screen with a message to the user.|
 | Related Artifacts | US 01.07.01 |
-| Basic Flow | |
+| **Basic Flow** | |
 | 1 | App displays list of all habits for the day. |
-| Exceptions | |
+| **Exceptions** | |
 | 1 | If there are no habits for the day display empty screen with a message to the user. |
 
 | UC 01.07 |  |
@@ -103,9 +103,9 @@
 | Postcondition | On success, the user is presented with some visuals and statistics relating to their completion of the habit. |
 | Extends | UC 1.03 |
 | Related Artifacts | US 01.08.01|
-| Basic Flow | |
+| **Basic Flow** | |
 | 1 | App displays statistics and visuals correlating to the selected habit. |
-| Exceptions | |
+| **Exceptions** | |
 | | |
 
 ## Habit Events:
@@ -119,13 +119,13 @@
 | Postcondition | On success, a habit event is created and stored in the user's habit history containing the completed habit's title, reason, date completed, optional comment, and any other relevant values. |
 | Constraints | Comment should be no more than 20 characters | 
 | Related Artifacts | US 02.01.01 |
-| Basic Flow | |
+| **Basic Flow** | |
 | 1 | App prompts User if they would like to add a comment. |
 | 2 | User selects yes option. |
 | 3 | App prompts User for comment. |
 | 4 | User inputs desired comment. |
 | 5 | App displays newly created habit event. |
-| Exceptions | |
+| **Exceptions** | |
 | 2 | If user selects no option, add no comment to the habit event and skip to 5. |
 | 4a | If comment field is empty, add no comment to the habit event. |
 | 4b | If comment field is invalid, display error message and re-prompt User. |
@@ -139,9 +139,9 @@
 | Precondition | A habit event has been saved to the user's history and has been selected by the user |
 | Postcondition | On success, the user is presented with a detailed overview of the selected habit event's values. |
 | Related Artifacts | US 02.04.01 |
-| Basic Flow | |
+| **Basic Flow** | |
 | 1 | App displays habit event and all of it's details. |
-| Exceptions | |
+| **Exceptions** | |
 | | |
 
 | UC 02.03 |  |
@@ -154,10 +154,10 @@
 | Postcondition | On success, the specified habit event is removed from the user's habit history. |
 | Extends | UC 02.02 |
 | Related Artifacts | US 02.06.01 |
-| Basic Flow | |
+| **Basic Flow** | |
 | 1 | App closes habit event view if open. |
 | 2 | App displays successful delete message to User. |
-| Exceptions | |
+| **Exceptions** | |
 | 2 | If delete is not successful, display error message to the User. |
 
 | UC 02.04 |  |
@@ -170,11 +170,11 @@
 | Postcondition | On success, the values of the habit event are updated to the newly specified values. |
 | Extends | UC 02.02 |
 | Related Artifacts | US 02.05.01 |
-| Basic Flow | |
+| **Basic Flow** | |
 | 1 | App prompts User for new habit event information. |
 | 2 | User inputs new habit event information. |
 | 3 | App displays habit event with new information. |
-| Exceptions | |
+| **Exceptions** | |
 | 2a | If fields are left unchanged, make no changes to the habit event. |
 | 2b | If fields are invalid, display error message and re-prompt User. |
 
@@ -188,13 +188,13 @@
 | Postcondition | On success, a photo is taken using the camera or from the phone's library and it is saved to the specified habit event. |
 | Constraints | Image should be under 65536 bytes in size |
 | Related Artifacts | US 02.03.01, US 02.07.01 |
-| Basic Flow | |
+| **Basic Flow** | |
 | 1 | App prompts User if they would like to add a photo to the habit event. |
 | 2 | User selects yes option. |
 | 3 | App prompts User to select a photo from their phone's library. |
 | 4 | User selects a photo they wish to add. |
 | 5 | App displays habit event with all of its details. |
-| Exceptions | |
+| **Exceptions** | |
 | 2 | If User selects no option, make no changes to the habit event and skip to 5. |
 | 4a | If no photo is selected, make no changes to the habit event. |
 | 4b | If photo is too large or otherwise invalid, display error message and re-prompt User. |
@@ -209,9 +209,9 @@
 | Precondition | User has had some habits occur. |
 | Postcondition | On success, a scrollable list of all their previous habits is displayed. On failure, display an empty screen with a message to the user. |
 | Related Artifacts | US 04.01.01 |
-| Basic Flow | |
+| **Basic Flow** | |
 | 1 | App displays a list of the User's habit history. |
-| Exceptions | |
+| **Exceptions** | |
 | 1 | If the user has no habits in their history, display an empty screen with a message to the User. |
 
 | UC 03.02 |  |
@@ -223,14 +223,24 @@
 | Precondition | The User has navigated to the screen displaying their habit history. |
 | Postcondition | On success, only the habits matching the search terms should be displayed in a list to the user. On failure, display an empty screen with a message to the user. |
 | Related Artifacts | US 04.02.01 |
-| Basic Flow | |
-| 1 | App prompts User to select filtering criteria. |
-| 2a | User selects a filter by type of habit option. |
-| 2b | User selects a filter by comment field option. |
-| 3a | App prompts User for type of habit to filter by. |
-| 3b | App prompts User for comment to filter by. |
-| Exceptions | |
-| 1 | |
+| **Basic Flow** | |
+| 1-1 | App prompts User to select filtering criteria. |
+| 1-2 | User selects a filter by type of habit option. |
+| 1-3 | App prompts User for type of habit to filter by. |
+| 1-4 | User selects type of habit to filter by. |
+| 1-5 | App displays list of matching habits. |
+| | |
+| 2-1 | App prompts User to select filtering criteria. |
+| 2-2 | User selects a filter by comment field option. |
+| 2-3 | App prompts User for comment to filter by. |
+| 2-4 | User inputs comment to filter by. |
+| 2-5 | App displays list of matching habits. |
+| **Exceptions** | |
+| 1-4 | If no type is selected, do not filter habit history list. |
+| 1-5 | If no matching habits, display an empty list with a message to the User. |
+| 2-4a | If no comment is entered, do not filter habit history list. |
+| 2-4b | If search terms are invalid, display error message and re-prompt User. |
+| 2-5 | If no matching habits, display an empty list with a message to the User. |
 
 ## Profile:
 | UC 04.01 |  |
@@ -242,10 +252,10 @@
 | Precondition | None. |
 | Postcondition | On success, a unique profile key is made for the user. |
 | Related Artifacts | US 03.01.01 |
-| Basic Flow | |
-| 1 | |
-| Exceptions | |
-| 1 | |
+| **Basic Flow** | |
+| 1 | App generates profile key for User. |
+| **Exceptions** | |
+| 1 | If key matches that of another User, attempts to create a different key. |
 
 ## Habit Following and Sharing:
 | UC 05.01 |  |
@@ -257,10 +267,13 @@
 | Precondition | User A knows the profile key of User B. |
 | Postcondition | User B should receive a follow request from User A. |
 | Related Artifacts | US 05.01.01 |
-| Basic Flow | |
-| 1 | |
-| Exceptions | |
-| 1 | |
+| **Basic Flow** | |
+| 1 | App prompts User for profile key of User B. |
+| 2 | User inputs profile key. |
+| 3 | App displays successful sent message to User A. |
+| **Exceptions** | |
+| 2 | If key is invalid, display error message and re-prompt User. |
+| 3 | If follow request is not sent, display error message to User. |
 
 | UC 05.02 |  |
 |---|---|
@@ -271,10 +284,12 @@
 | Precondition | User B should have sent a request to User A. |
 | Postcondition | User B should be added to User A's followers. |
 | Related Artifacts | US 05.02.01 |
-| Basic Flow | |
-| 1 | |
-| Exceptions | |
-| 1 | |
+| **Basic Flow** | |
+| 1 | App prompts User A to accept follow request. |
+| 2 | User A selects accept option. |
+| 3 | App notifies User B that follow request has been accepted. |
+| **Exceptions** | |
+| 3 | If User A selects no option, do not notify User B. |
 
 | UC 05.03 |  |
 |---|---|
@@ -285,10 +300,11 @@
 | Precondition | User is following another User. |
 | Postcondition | On success, displays a list of habits from followed users ordered by participant identifier then habit title. On failure, display an empty screen with a message to the user. |
 | Related Artifacts | US 05.03.01 |
-| Basic Flow | |
-| 1 | |
-| Exceptions | |
-| 1 | |
+| **Basic Flow** | |
+| 1 | App displays sorted list of habits from followed Users.|
+| **Exceptions** | |
+| 1a | If User is not following anyone, display an empty screen with a message to the User. |
+| 1b | If followed users do not have any habits, display an empty screen with a message to the User. | 
 
 ## Geolocation and Maps:
 | UC 06.01 |  |
@@ -301,10 +317,12 @@
 | Postcondition | The habit event should now list the new location. |
 | Extends | UC 02.01, UC 02.04 |
 | Related Artifacts | US 06.01.01 |
-| Basic Flow | |
-| 1 | |
-| Exceptions | |
-| 1 | |
+| **Basic Flow** | |
+| 1 | App prompts User if they would like to add their current location to the habit event. |
+| 2 | User selects yes option. |
+| 3 | App displays habit event and all of its relevant information. |
+| **Exceptions** | |
+| 2 | If User selects no option, do not make any changes to the habit event. |
 
 | UC 06.02 |  |
 |---|---|
@@ -315,10 +333,10 @@
 | Precondition | User should have some habits with a location. |
 | Postcondition | On success, a map displaying the locations of all the user's habit events is displayed. |
 | Related Artifacts | US 06.02.01 |
-| Basic Flow | |
-| 1 | |
-| Exceptions | |
-| 1 | |
+| **Basic Flow** | |
+| 1 | App displays zoomed out map showing locations of all habit events. |
+| **Exceptions** | |
+| 1 | If there are no locations, display a map of the area around the user's last known location. |
 
 | UC 06.03 |  |
 |---|---|
@@ -329,8 +347,8 @@
 | Precondition | User should be following some users with habits that have locations. |
 | Postcondition | On success, a map displaying the locations of all the habits from the people the user is following is shown. The locations of the followed people appear as a different color. |
 | Related Artifacts | US 06.03.01 |
-| Basic Flow | |
-| 1 | |
+| **Basic Flow** | |
+| 1 | App prompts User for which follower location to display. |
 | Exceptions | |
 | 1 | |
 
