@@ -222,6 +222,7 @@
 | Trigger | User has selected filter habit history list option. |
 | Precondition | The User has navigated to the screen displaying their habit history. |
 | Postcondition | On success, only the habits matching the search terms should be displayed in a list to the user. On failure, display an empty screen with a message to the user. |
+| Extends | UC 03.01 |
 | Related Artifacts | US 04.02.01 |
 | **Basic Flow** | |
 | 1-1 | App prompts User to select filtering criteria. |
@@ -346,11 +347,15 @@
 | Trigger | User clicks on display follower locations button from map screen. |
 | Precondition | User should be following some users with habits that have locations. |
 | Postcondition | On success, a map displaying the locations of all the habits from the people the user is following is shown. The locations of the followed people appear as a different color. |
+| Extends | UC 06.02 |
 | Related Artifacts | US 06.03.01 |
 | **Basic Flow** | |
-| 1 | App prompts User for which follower location to display. |
-| Exceptions | |
-| 1 | |
+| 1 | App prompts User for which followed user locations to display. |
+| 2 | User selects followed users. |
+| 3 | App displays map showing locations of habits from selected users. |
+| **Exceptions** | |
+| 2 | If User does not select any users, do not display location of any followed users. |
+| 3 | If selected users do not have any locations, do not make any changes to the map screen. |
 
 | UC 06.04 |  |
 |---|---|
@@ -360,11 +365,12 @@
 | Trigger | User clicks on display nearby events button from map screen. |
 | Precondition | User should have GPS and location services turned on. User should be following some people with habits that have locations. User should have some habits that have locations. |
 | Postcondition | On success, a map displaying a 5km radius from the current location as well as any events inside that radius is displayed. |
+| Extends | UC 06.02 |
 | Related Artifacts | US 06.04.01 |
-| Basic Flow | |
-| 1 | |
-| Exceptions | |
-| 1 | |
+| **Basic Flow** | |
+| 1 | App displays a map showing 5km radius from current location as well as any habits in that radius. |
+| **Exceptions** | |
+| 1 | If there are no habits in the radius, show only the 5km radius. |
 
 ## Offline Behaviour:
 | UC 07.01 |  |
@@ -376,7 +382,10 @@
 | Precondition | A local file containing any offline changes. A server containing some version of the habits/events. |
 | Postcondition | The information on the server is synced up to information in the local file. |
 | Related Artifacts | US 07.01.01 |
-| Basic Flow | |
-| 1 | |
-| Exceptions | |
-| 1 | |
+| **Basic Flow** | |
+| 1 | App notifies User when they are offline. |
+| 2 | User makes some changes while offline. |
+| 3 | App detects an internet connection and notifies User that a sync is in progress. |
+| 4 | App notifies User when the sync is successful. | 
+| **Exceptions** | |
+| 4 | If sync fails, notify User, wait for a period, and then try again. |
