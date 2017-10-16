@@ -9,7 +9,7 @@
 | Postcondition | On success, a new habit is created |
 | Constraints | Title should be no more than 20 characters, and reason should be no more than 30 characters. |
 | Related Artifacts | US 01.01.01, US 01.06.01 |
-| Basic Flow | |
+| **Basic Flow** | |
 | 1 | App prompts user for new habit information. |
 | 2 | User inputs new habit information. |
 | Exceptions | |
