@@ -10,9 +10,10 @@
 | Constraints | Title should be no more than 20 characters, and reason should be no more than 30 characters. |
 | Related Artifacts | US 01.01.01, US 01.06.01 |
 | Basic Flow | |
-| 1 | |
+| 1 | App prompts user for new habit information. |
+| 2 | User inputs new habit information. |
 | Exceptions | |
-| 1 | |
+| 2 | If given inputs are not valid, display error message and re-prompt the user. |
 
 | UC 01.02 |    |
 |------|---------|
@@ -25,9 +26,10 @@
 | Extends | UC 01.01 |
 | Related Artifacts | US 01.02.01 |
 | Basic Flow | |
-| 1 | |
+| 1 | App prompts User to select days of the week. |
+| 2 | User selects days of the week. |
 | Exceptions | |
-| 1 | |
+| 2 | If no days are selected, do not update habit item. |
 
 | UC 01.03 |  |
 |---|---|
@@ -39,9 +41,9 @@
 | Postcondition | On success, the user is presented with a detailed overview of the specified habit's values. |
 | Related Artifacts | US 01.03.01|
 | Basic Flow | |
-| 1 | |
+| 1 | App displays habit with full details. |
 | Exceptions | |
-| 1 | |
+| | |
 
 | UC 01.04 |  |
 |---|---|
@@ -54,9 +56,10 @@
 | Extends | UC 1.03 |
 | Related Artifacts | US 01.05.01 |
 | Basic Flow | |
-| 1 | |
+| 1 | App closes habit view if open. |
+| 2 | App notifies User of successful deletion. |
 | Exceptions | |
-| 1 | |
+| 2 | If delete is not successful, send error message. |
 
 | UC 01.05 |  |
 |---|---|
@@ -69,9 +72,12 @@
 | Extends | UC 1.03|
 | Related Artifacts | US 01.04.01 |
 | Basic Flow | |
-| 1 | |
+| 1 | App prompts user for new information. |
+| 2 | User inputs new information. |
+| 3 | App displays habit with new information. |
 | Exceptions | |
-| 1 | |
+| 2a | If fields are left unchanged do not update habit. |
+| 2b | If fields are invalid display error message and re-prompt User. |
 
 | UC 01.06 |  |
 |---|---|
@@ -83,9 +89,9 @@
 | Postcondition | On success, all habits for the day are displayed in a scrollable list. On failure, display an empty screen with a message to the user.|
 | Related Artifacts | US 01.07.01 |
 | Basic Flow | |
-| 1 | |
+| 1 | App displays list of all habits for the day. |
 | Exceptions | |
-| 1 | |
+| 1 | If there are no habits for the day display empty screen with a message to the user. |
 
 | UC 01.07 |  |
 |---|---|
@@ -98,9 +104,9 @@
 | Extends | UC 1.03 |
 | Related Artifacts | US 01.08.01|
 | Basic Flow | |
-| 1 | |
+| 1 | App displays statistics and visuals correlating to the selected habit. |
 | Exceptions | |
-| 1 | |
+| | |
 
 ## Habit Events:
 | UC 02.01 |  |
@@ -114,9 +120,15 @@
 | Constraints | Comment should be no more than 20 characters | 
 | Related Artifacts | US 02.01.01 |
 | Basic Flow | |
-| 1 | |
+| 1 | App prompts User if they would like to add a comment. |
+| 2 | User selects yes option. |
+| 3 | App prompts User for comment. |
+| 4 | User inputs desired comment. |
+| 5 | App displays newly created habit event. |
 | Exceptions | |
-| 1 | |
+| 2 | If user selects no option, add no comment to the habit event and skip to 5. |
+| 4a | If comment field is empty, add no comment to the habit event. |
+| 4b | If comment field is invalid, display error message and re-prompt User. |
 
 | UC 02.02 |  |
 |---|---|
@@ -128,9 +140,9 @@
 | Postcondition | On success, the user is presented with a detailed overview of the selected habit event's values. |
 | Related Artifacts | US 02.04.01 |
 | Basic Flow | |
-| 1 | |
+| 1 | App displays habit event and all of it's details. |
 | Exceptions | |
-| 1 | |
+| | |
 
 | UC 02.03 |  |
 |---|---|
@@ -143,9 +155,10 @@
 | Extends | UC 02.02 |
 | Related Artifacts | US 02.06.01 |
 | Basic Flow | |
-| 1 | |
+| 1 | App closes habit event view if open. |
+| 2 | App displays successful delete message to User. |
 | Exceptions | |
-| 1 | |
+| 2 | If delete is not successful, display error message to the User. |
 
 | UC 02.04 |  |
 |---|---|
@@ -158,9 +171,12 @@
 | Extends | UC 02.02 |
 | Related Artifacts | US 02.05.01 |
 | Basic Flow | |
-| 1 | |
+| 1 | App prompts User for new habit event information. |
+| 2 | User inputs new habit event information. |
+| 3 | App displays habit event with new information. |
 | Exceptions | |
-| 1 | |
+| 2a | If fields are left unchanged, make no changes to the habit event. |
+| 2b | If fields are invalid, display error message and re-prompt User. |
 
 | UC 02.05 |  |
 |---|---|
@@ -173,9 +189,15 @@
 | Constraints | Image should be under 65536 bytes in size |
 | Related Artifacts | US 02.03.01, US 02.07.01 |
 | Basic Flow | |
-| 1 | |
+| 1 | App prompts User if they would like to add a photo to the habit event. |
+| 2 | User selects yes option. |
+| 3 | App prompts User to select a photo from their phone's library. |
+| 4 | User selects a photo they wish to add. |
+| 5 | App displays habit event with all of its details. |
 | Exceptions | |
-| 1 | |
+| 2 | If User selects no option, make no changes to the habit event and skip to 5. |
+| 4a | If no photo is selected, make no changes to the habit event. |
+| 4b | If photo is too large or otherwise invalid, display error message and re-prompt User. |
 
 ## Habit History:
 | UC 03.01 |  |
@@ -188,21 +210,25 @@
 | Postcondition | On success, a scrollable list of all their previous habits is displayed. On failure, display an empty screen with a message to the user. |
 | Related Artifacts | US 04.01.01 |
 | Basic Flow | |
-| 1 | |
+| 1 | App displays a list of the User's habit history. |
 | Exceptions | |
-| 1 | |
+| 1 | If the user has no habits in their history, display an empty screen with a message to the User. |
 
 | UC 03.02 |  |
 |---|---|
 | Name | FilterHabitHistory |
 | Participating Actors | User |
 | Goal | User should be able to filter the list of their habit history with some keywords. |
-| Trigger | A search bar should be filled with the keyword to filter by and a drop down menu should select what to filter through (title, comment, etc.). The User should have to click a button to initiate the search. |
+| Trigger | User has selected filter habit history list option. |
 | Precondition | The User has navigated to the screen displaying their habit history. |
 | Postcondition | On success, only the habits matching the search terms should be displayed in a list to the user. On failure, display an empty screen with a message to the user. |
 | Related Artifacts | US 04.02.01 |
 | Basic Flow | |
-| 1 | |
+| 1 | App prompts User to select filtering criteria. |
+| 2a | User selects a filter by type of habit option. |
+| 2b | User selects a filter by comment field option. |
+| 3a | App prompts User for type of habit to filter by. |
+| 3b | App prompts User for comment to filter by. |
 | Exceptions | |
 | 1 | |
 
