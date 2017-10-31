@@ -1,11 +1,11 @@
 # Project Part 4:
 | Oct. 23 - Oct. 27 | Assigned To: | Oct. 30 - Nov. 3 | Assigned To: | Nov. 6 - Nov. 10 | Assigned To: |
 |-------------------|--------------|------------------|--------------|------------------|--------------|
-| Create Habit |  | Edit Habit |  | View Habit History (Sorted) |   |
-| Create Habit Event |  | Edit Habit Event |  | Delete Habit |  |
-| View Habit Details |  | Habit Schedule & Comment |  | Delete Habit Event |  |
-| View Habit Event Details |  | View Habit List |  | Add Photo to Habit Event |  |
-| Profile Setup |  | Add Habit to History |  |  |  |
+| Create Habit | Andrew | Edit Habit | Simone | View Habit History (Sorted) | Ken  |
+| Create Habit Event | Andrew | Edit Habit Event | Simone | Delete Habit | Simone |
+| View Habit Details | Ken | Habit Schedule & Comment | Tony | Delete Habit Event | Tony |
+| View Habit Event Details | Ken | View Habit List | Ken | Add Photo to Habit Event | Tony |
+| Profile Setup | Celeste | Add Habit to History | Tony |  |  |
 
 # Project Part 5:
 | Nov. 13 - Nov. 17 | Assigned To: | Nov. 20 - Nov. 24 | Assigned To: | Nov. 27 - Dec. 1 | Assigned To: |
