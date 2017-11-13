@@ -14,7 +14,8 @@
 | Filter Habit History by Type |  | View Following |  | Highlight Nearby Habit Events |  |
 | Filter Habit History by Comment | Celeste | Add Location to Habit Event |  | Sync Offline Changes |  |
 | Request to Follow |  | View Habit Events on Map |  | Wow Factor |  |
-| Grant Follow Request | Celeste |  |  |  |  | Implement ElasticSearch Server |  |  |  |  |  |
+| Grant Follow Request | Celeste |  |  |  |  |
+| Implement ElasticSearch Server |  |  |  |  |  |
 
 ## User Stories:
 * As a participant, I want to add a new type of habit, giving it a brief title, reason, and date to start.
