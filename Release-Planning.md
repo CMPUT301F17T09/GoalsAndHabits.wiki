@@ -10,11 +10,11 @@
 # Project Part 5:
 | Nov. 13 - Nov. 17 | Assigned To: | Nov. 20 - Nov. 24 | Assigned To: | Nov. 27 - Dec. 1 | Assigned To: |
 |-------------------|--------------|-------------------|--------------|------------------|--------------|
-| Habit Status Indicator |  | View Followers |  | Map Following Habit Events |   |
+| Habit Status Indicator |  | View Followers | Celeste | Map Following Habit Events |   |
 | Filter Habit History by Type |  | View Following |  | Highlight Nearby Habit Events |  |
-| Filter Habit History by Comment |  | Add Location to Habit Event |  | Sync Offline Changes |  |
+| Filter Habit History by Comment | Celeste | Add Location to Habit Event |  | Sync Offline Changes |  |
 | Request to Follow |  | View Habit Events on Map |  | Wow Factor |  |
-| Grant Follow Request |  |  |  |  |  |
+| Grant Follow Request | Celeste |  |  |  |  |
 
 ## User Stories:
 * As a participant, I want to add a new type of habit, giving it a brief title, reason, and date to start.
