@@ -12,10 +12,10 @@
 |-------------------|--------------|-------------------|--------------|------------------|--------------|
 | Habit Status Indicator |  | View Followers | Celeste | Map Following Habit Events |   |
 | Filter Habit History by Type | Ken | View Following |  | Highlight Nearby Habit Events |  |
-| Filter Habit History by Comment | Celeste | Add Location to Habit Event | Ken | Sync Offline Changes |  |
+| Filter Habit History by Comment | Celeste | Add Location to Habit Event | Ken | Sync Offline Changes | Andrew |
 | Request to Follow |  | View Habit Events on Map |  | Wow Factor |  |
 | Grant Follow Request | Celeste |  |  |  |  |
-| Implement ElasticSearch Server |  |  |  |  |  |
+| Implement ElasticSearch Server | Andrew |  |  |  |  |
 
 ## User Stories:
 * As a participant, I want to add a new type of habit, giving it a brief title, reason, and date to start.
