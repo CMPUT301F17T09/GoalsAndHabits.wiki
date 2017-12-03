@@ -83,10 +83,10 @@
 |---|---|
 | Name | ViewHabitList |
 | Participating Actors | User |
-| Goal | User views a list of their habits for the day. |
+| Goal | User views a list of their habits. Habits for the day are displayed with an alarm icon.|
 | Trigger | On app start or on menu selection. |
 | Precondition | At least 1 habit has been created and saved. |
-| Postcondition | On success, all habits for the day are displayed in a scrollable list. On failure, display an empty screen with a message to the user.|
+| Postcondition | On success, all habits types are displayed. Habit types to completed today are shown with an alarm icon.|
 | Related Artifacts | US 01.07.01 |
 | **Basic Flow** | |
 | 1 | App displays list of all habits for the day. |
@@ -114,21 +114,18 @@
 | Name | CreateHabitEvent |
 | Participating Actors | User |
 | Goal | A habit event is added to the user's habit history. |
-| Trigger | User selects add habit event option after completing a habit. |
-| Precondition | After a user completes a habit they have created, this option becomes available. |
+| Trigger | User selects add habit event option. |
+| Precondition | Habit type is scheduled to be completed today.  |
 | Postcondition | On success, a habit event is created and stored in the user's habit history containing the completed habit's title, reason, date completed, optional comment, and any other relevant values. |
 | Constraints | Comment should be no more than 20 characters | 
 | Related Artifacts | US 02.01.01 |
 | **Basic Flow** | |
-| 1 | App prompts User if they would like to add a comment. |
-| 2 | User selects yes option. |
-| 3 | App prompts User for comment. |
-| 4 | User inputs desired comment. |
-| 5 | App displays newly created habit event. |
+| 1 | App prompts User for optional comment and date of event|
+| 2 | User inputs desired comment. |
+| 3 | User inputs date of event. |
+| 4 | App displays newly created habit event. |
 | **Exceptions** | |
-| 2 | If user selects no option, add no comment to the habit event and skip to 5. |
-| 4a | If comment field is empty, add no comment to the habit event. |
-| 4b | If comment field is invalid, display error message and re-prompt User. |
+| 2 | If comment field is empty, add no comment to the habit event. |
 
 | UC 02.02 |  |
 |---|---|
@@ -183,21 +180,20 @@
 | Name | AddPhotoHabitEvent |
 | Participating Actors | User |
 | Goal | User should be able to attach a photo to their habit event. |
-| Trigger | When creating a new habit event a prompt/button should appear so the user can add an optional picture. Should occur when the user edits the habit event as well.|
-| Precondition | A habit has been completed and the user wishes to add the event to their history. |
-| Postcondition | On success, a photo is taken using the camera or from the phone's library and it is saved to the specified habit event. |
+| Trigger | When editing a habit event, user selects add photo option. |
+| Precondition | A habit has been created and a user has a photo they want to add to the event. |
+| Postcondition | On success, a photo is taken from the phone's library and it is saved to the specified habit event.|
 | Constraints | Image should be under 65536 bytes in size |
 | Related Artifacts | US 02.03.01, US 02.07.01 |
 | **Basic Flow** | |
-| 1 | App prompts User if they would like to add a photo to the habit event. |
-| 2 | User selects yes option. |
-| 3 | App prompts User to select a photo from their phone's library. |
-| 4 | User selects a photo they wish to add. |
-| 5 | App displays habit event with all of its details. |
+| 1 | App prompts User for library permission. |
+| 2 | App prompts User to select a photo from their phone's library. |
+| 3 | User selects a photo they wish to add. |
+| 4 | App displays habit event with all of its details. |
 | **Exceptions** | |
-| 2 | If User selects no option, make no changes to the habit event and skip to 5. |
-| 4a | If no photo is selected, make no changes to the habit event. |
-| 4b | If photo is too large or otherwise invalid, display error message and re-prompt User. |
+| 1 | If User denies permissions, do not try to add photo |
+| 3 | If no photo is selected, make no changes to the habit event. |
+
 
 ## Habit History:
 | UC 03.01 |  |
@@ -225,38 +221,29 @@
 | Extends | UC 03.01 |
 | Related Artifacts | US 04.02.01 |
 | **Basic Flow** | |
-| 1-1 | App prompts User to select filtering criteria. |
-| 1-2 | User selects a filter by type of habit option. |
-| 1-3 | App prompts User for type of habit to filter by. |
-| 1-4 | User selects type of habit to filter by. |
-| 1-5 | App displays list of matching habits. |
-| | |
-| 2-1 | App prompts User to select filtering criteria. |
-| 2-2 | User selects a filter by comment field option. |
-| 2-3 | App prompts User for comment to filter by. |
-| 2-4 | User inputs comment to filter by. |
-| 2-5 | App displays list of matching habits. |
+| 1-1 | App prompts User to enter filtering criteria, either habit type or comment field. |
+| 1-2 | User enters filtering criteria. |
+| 1-3 | App displays list of matching habits. |
 | **Exceptions** | |
-| 1-4 | If no type is selected, do not filter habit history list. |
-| 1-5 | If no matching habits, display an empty list with a message to the User. |
-| 2-4a | If no comment is entered, do not filter habit history list. |
-| 2-4b | If search terms are invalid, display error message and re-prompt User. |
-| 2-5 | If no matching habits, display an empty list with a message to the User. |
+| 1-1 | If no criteria is entered, do not filter habit history list. |
+| 1-3 | If no matching habits, display an empty list with a message to the User. |
 
 ## Profile:
 | UC 04.01 |  |
 |---|---|
 | Name | ProfileCreation |
 | Participating Actors | User |
-| Goal | User should have a unique profile key assigned to them. |
+| Goal | User should have a unique profile assigned to them. |
 | Trigger | On first start of app. |
 | Precondition | None. |
-| Postcondition | On success, a unique profile key is made for the user. |
+| Postcondition | On success, a unique profile is made for the user. |
 | Related Artifacts | US 03.01.01 |
 | **Basic Flow** | |
-| 1 | App generates profile key for User. |
+| 1 | App prompts user for desired username. |
+| 2 | User enters desired username. |
+| 3 | App creates profile for new username. |
 | **Exceptions** | |
-| 1 | If key matches that of another User, attempts to create a different key. |
+| 3 | If entered username matches that of another User, notifies user and prompts for a different name. |
 
 ## Habit Following and Sharing:
 | UC 05.01 |  |
@@ -313,69 +300,65 @@
 | Name | AddLocationHabitEvent |
 | Participating Actors | User |
 | Goal | User should be able to add their current location to a habit event. |
-| Trigger | Upon creation of a new habit event or editing a habit event. |
+| Trigger | When editing a habit event, user selects add location option. |
 | Precondition | The User must have GPS and location services activated on their phone as well as habit event they wish to update. |
 | Postcondition | The habit event should now list the new location. |
 | Extends | UC 02.01, UC 02.04 |
 | Related Artifacts | US 06.01.01 |
 | **Basic Flow** | |
-| 1 | App prompts User if they would like to add their current location to the habit event. |
-| 2 | User selects yes option. |
-| 3 | App displays habit event and all of its relevant information. |
+| 1 | App prompts for location permission. |
+| 2 | User grants permission. |
+| 3 | App displays current location on habit event view. |
 | **Exceptions** | |
-| 2 | If User selects no option, do not make any changes to the habit event. |
+| 2 | If User denies permission, do not make any attempt to add a location. |
 
 | UC 06.02 |  |
 |---|---|
-| Name | ViewMapHabitEvents |
+| Name | ViewMapFilteredHistory |
 | Participating Actors | User |
-| Goal | User should be able to view a Map that displays the locations of their habit events. |
-| Trigger | On menu selection. |
-| Precondition | User should have some habits with a location. |
-| Postcondition | On success, a map displaying the locations of all the user's habit events is displayed. |
+| Goal | User should be able to view a Map that displays the locations of their habit events from their filtered habit history. |
+| Trigger | When viewing habit history, User selects view on map option. |
+| Precondition | User should have filtered their habit history by some search criteria. |
+| Postcondition | On success, a map displaying the locations of user's filtered habit events is displayed. |
 | Related Artifacts | US 06.02.01 |
 | **Basic Flow** | |
-| 1 | App displays zoomed out map showing locations of all habit events. |
+| 1 | App displays zoomed out map showing locations of filtered habit events. |
 | **Exceptions** | |
-| 1 | If there are no locations, display a map of the area around the user's last known location. |
+| 1 | If there are no locations, display a map with no markers. |
 
 | UC 06.03 |  |
 |---|---|
-| Name | ViewMapFollowerEvents |
+| Name | ViewMapAllEvents |
 | Participating Actors | User |
-| Goal | User should be able to view the locations of habit events from users that they follow. |
-| Trigger | User clicks on display follower locations button from map screen. |
-| Precondition | User should be following some users with habits that have locations. |
-| Postcondition | On success, a map displaying the locations of all the habits from the people the user is following is shown. The locations of the followed people appear as a different color. |
-| Extends | UC 06.02 |
+| Goal | User should be able to view the locations of all of their own habit events as well as those from users that they follow. |
+| Trigger | On menu selection. |
+| Precondition | User has events with locations or is following some users with habits that have locations. |
+| Postcondition | On success, a map displaying the locations of all the events is shown. The locations of the followed events appear as a different color. |
 | Related Artifacts | US 06.03.01 |
 | **Basic Flow** | |
-| 1 | App prompts User for which followed user locations to display. |
-| 2 | User selects followed users. |
-| 3 | App displays map showing locations of habits from selected users. |
+| 1 | App displays locations of all events. |
 | **Exceptions** | |
-| 2 | If User does not select any users, do not display location of any followed users. |
-| 3 | If selected users do not have any locations, do not make any changes to the map screen. |
+| 1 | If events do not have any locations, do not make any changes to the map screen. |
 
 | UC 06.04 |  |
 |---|---|
 | Name | HighlightNearbyHabitEvents |
 | Participating Actors | User |
 | Goal | User should be able to display a map showing all events from themselves and users they follow that are in a 5km radius of their current location. |
-| Trigger | User clicks on display nearby events button from map screen. |
+| Trigger | When viewing all events on map, User selects nearby events option. |
 | Precondition | User should have GPS and location services turned on. User should be following some people with habits that have locations. User should have some habits that have locations. |
-| Postcondition | On success, a map displaying a 5km radius from the current location as well as any events inside that radius is displayed. |
-| Extends | UC 06.02 |
+| Postcondition | On success, only events within 5km of last known location are shown on the map. |
+| Extends | UC 06.03 |
 | Related Artifacts | US 06.04.01 |
 | **Basic Flow** | |
-| 1 | App displays a map showing 5km radius from current location as well as any habits in that radius. |
+| 1 | App displays a map showing any events with 5km of last known location.|
 | **Exceptions** | |
-| 1 | If there are no habits in the radius, show only the 5km radius. |
+| 1 | If there are no habits in the radius, don't show any markers. |
 
 ## Offline Behaviour:
 | UC 07.01 |  |
 |---|---|
-| Name | SynchOfflineChanges |
+| Name | SyncOfflineChanges |
 | Participating Actors | User |
 | Goal | User should be able to add/edit/delete habits/events offline and sync them to the server once connection is established.  |
 | Trigger | Connection to the server. |
@@ -383,9 +366,7 @@
 | Postcondition | The information on the server is synced up to information in the local file. |
 | Related Artifacts | US 07.01.01 |
 | **Basic Flow** | |
-| 1 | App notifies User when they are offline. |
-| 2 | User makes some changes while offline. |
-| 3 | App detects an internet connection and notifies User that a sync is in progress. |
-| 4 | App notifies User when the sync is successful. | 
+| 1 | User makes some changes while offline. |
+| 2 | App detects an internet connection and syncs changes. | 
 | **Exceptions** | |
-| 4 | If sync fails, notify User, wait for a period, and then try again. |
+| 2 | If sync fails, notify User, wait for a period, and then try again. |
