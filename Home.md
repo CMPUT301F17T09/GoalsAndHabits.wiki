@@ -5,6 +5,6 @@ GoalsAndHabits is a user friendly app that allows you to track, encourage, and s
 ![logo](https://i.imgur.com/gbvSu1K.png)
 
 
-[![Imgur](https://i.imgur.com/r5uXNUs.png)](https://youtu.be/B1r5tHdZdH8)
+[![Imgur](https://i.imgur.com/r5uXNUs.png)](https://youtu.be/SCSml57NLME)
 
 
