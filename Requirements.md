@@ -275,9 +275,8 @@
 | **Basic Flow** | |
 | 1 | App prompts User A to accept follow request. |
 | 2 | User A selects accept option. |
-| 3 | App notifies User B that follow request has been accepted. |
 | **Exceptions** | |
-| 3 | If User A selects no option, do not notify User B. |
+|||
 
 | UC 05.03 |  |
 |---|---|
