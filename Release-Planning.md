@@ -10,11 +10,11 @@
 # Project Part 5:
 | Nov. 13 - Nov. 17 | Assigned To: | Nov. 20 - Nov. 24 | Assigned To: | Nov. 27 - Dec. 1 | Assigned To: |
 |-------------------|--------------|-------------------|--------------|------------------|--------------|
-| Habit Status Indicator |  | View Followers | Celeste | Map Following Habit Events |   |
-| Filter Habit History by Type | Ken | View Following | Simone | Highlight Nearby Habit Events |  |
+| Habit Status Indicator | Andrew | View Followers | Celeste | Map Following Habit Events | Ken |
+| Filter Habit History by Type | Ken | View Following | Simone | Highlight Nearby Habit Events | Ken |
 | Filter Habit History by Comment | Celeste | Add Location to Habit Event | Ken | Sync Offline Changes | Andrew |
-| Request to Follow | Simone | View Habit Events on Map | Simone | Wow Factor |  |
-| Grant Follow Request | Celeste |  |  |  |  |
+| Request to Follow | Simone | View Habit Events on Map | Simone | Wow Factor | Celeste |
+| Grant Follow Request | Celeste |  |  | Demo Video | Tony |
 | Implement ElasticSearch Server | Andrew |  |  |  |  |
 
 ## User Stories:
