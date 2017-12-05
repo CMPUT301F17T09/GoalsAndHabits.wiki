@@ -13,7 +13,8 @@
 | Profile Setup | Celeste | Add Habit to History | Tony |  |  |
 
 # Project Part 5:
-* Note: "Pushed" here means "completion deadline pushed"
+* Note: "Pushed" here means "completion deadline pushed" 
+
 | Week 1 | Assigned To: | Week 2 | Assigned To: | Week 3 | Assigned To: |
 |-------------------|--------------|-------------------|--------------|------------------|--------------|
 | Habit Status Indicator | Andrew (continued work in all weeks) | View Followers | Celeste (pushed to week 3) | Map Following Habit Events | Ken |
