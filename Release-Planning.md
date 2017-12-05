@@ -8,8 +8,8 @@
 | Week 1 | Assigned To: | Week 2 | Assigned To: | Week 3 | Assigned To: |
 |-------------------|--------------|------------------|--------------|------------------|--------------|
 | Create Habit | Andrew | Edit Habit | Simone | View Habit History (Sorted) | Ken  |
-| Create Habit Event | Andrew | Edit Habit Event | Simone (pushed to Part 5) | Delete Habit | Simone (Pushed to Part 5) |
-| View Habit Details | Ken | Habit Schedule & Comment | Tony | Delete Habit Event |  |
+| Create Habit Event | Andrew | Edit Habit Event | Simone (pushed to Part 5) | Delete Habit | Simone |
+| View Habit Details | Ken | Habit Schedule & Comment | Tony | Delete Habit Event | Simone (Pushed to Part 5) |
 | View Habit Event Details | Ken | View Habit List | Ken | Add Photo to Habit Event | Simone (pushed to Part 5) |
 | Profile Setup | Celeste | Add Habit to History | Tony |  |  |
 
