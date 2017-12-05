@@ -19,7 +19,7 @@
 | Filter Habit History by Type | Celeste (pushed to week 2) | View Following | Celeste (pushed to week 3) | Highlight Nearby Habit Events | Ken |
 | Filter Habit History by Comment | Celeste (pushed to week 2) | Add Location to Habit Event | Ken (pushed to week 3) | Sync Offline Changes | Andrew (pushed back to week 2) |
 | Request to Follow | Celeste (pushed to week 2) | View Habit Events on Map | Ken (pushed to week 3) | Wow Factor | Celeste |
-| Grant Follow Request | Celeste (pushed to week 2) | Habit Schedule | Andrew (pushed to week 2) | Demo Video | Tony |
+| Grant Follow Request | Celeste (pushed to week 2) | Habit Schedule | Andrew | Demo Video | Tony |
 | Implement ElasticSearch Server | Andrew | Habit Stats | Andrew |  |  |
 
 ## User Stories:
