@@ -1,3 +1,8 @@
+#  Future Implementations (Outstanding Issues After Project Part 5):
+* Likes and comments are displayed when added, but are not saved to the habit event.
+* Editing a habit event will make its comment non-null, allowing it to be found when filtering by comment.
+* Comment/Habit Type search uses regex and crashes upon searches using special characters
+
 # Project Part 4:
 | Oct. 23 - Oct. 27 | Assigned To: | Oct. 30 - Nov. 3 | Assigned To: | Nov. 6 - Nov. 10 | Assigned To: |
 |-------------------|--------------|------------------|--------------|------------------|--------------|
