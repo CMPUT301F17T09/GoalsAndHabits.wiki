@@ -2,6 +2,7 @@
 * Likes and comments are displayed when added, but are not saved to the habit event.
 * Editing a habit event will make its comment non-null, allowing it to be found when filtering by comment.
 * Comment/Habit Type search uses regex and crashes upon searches using special characters
+* Some TextViews (Habit Status, Habit Schedule) Can become too long and go beyond the emulator/phone screen edge
 
 # Project Part 4:
 | Week 1 | Assigned To: | Week 2 | Assigned To: | Week 3 | Assigned To: |
