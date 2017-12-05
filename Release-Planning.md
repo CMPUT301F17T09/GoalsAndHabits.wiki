@@ -4,22 +4,22 @@
 * Comment/Habit Type search uses regex and crashes upon searches using special characters
 
 # Project Part 4:
-| Oct. 23 - Oct. 27 | Assigned To: | Oct. 30 - Nov. 3 | Assigned To: | Nov. 6 - Nov. 10 | Assigned To: |
+| Week 1 | Assigned To: | Week 2 | Assigned To: | Week 3 | Assigned To: |
 |-------------------|--------------|------------------|--------------|------------------|--------------|
 | Create Habit | Andrew | Edit Habit | Simone | View Habit History (Sorted) | Ken  |
-| Create Habit Event | Andrew | Edit Habit Event | Simone | Delete Habit | Simone |
-| View Habit Details | Ken | Habit Schedule & Comment | Tony | Delete Habit Event | Tony |
-| View Habit Event Details | Ken | View Habit List | Ken | Add Photo to Habit Event | Tony |
+| Create Habit Event | Andrew | Edit Habit Event | Simone (pushed to Part 5) | Delete Habit | Simone (Pushed to Part 5) |
+| View Habit Details | Ken | Habit Schedule & Comment | Tony | Delete Habit Event |  |
+| View Habit Event Details | Ken | View Habit List | Ken | Add Photo to Habit Event | Simone (pushed to Part 5) |
 | Profile Setup | Celeste | Add Habit to History | Tony |  |  |
 
 # Project Part 5:
-| Nov. 13 - Nov. 17 | Assigned To: | Nov. 20 - Nov. 24 | Assigned To: | Nov. 27 - Dec. 1 | Assigned To: |
+| Week 1 | Assigned To: | Week 2 | Assigned To: | Week 3 | Assigned To: |
 |-------------------|--------------|-------------------|--------------|------------------|--------------|
-| Habit Status Indicator | Andrew | View Followers | Celeste | Map Following Habit Events | Ken |
-| Filter Habit History by Type | Celeste | View Following | Celeste | Highlight Nearby Habit Events | Ken |
-| Filter Habit History by Comment | Celeste | Add Location to Habit Event | Ken | Sync Offline Changes | Andrew |
-| Request to Follow | Celeste | View Habit Events on Map | Simone | Wow Factor | Celeste |
-| Grant Follow Request | Celeste | Habit Schedule | Andrew | Demo Video | Tony |
+| Habit Status Indicator | Andrew (continued work in all weeks) | View Followers | Celeste (pushed to week 3) | Map Following Habit Events | Ken |
+| Filter Habit History by Type | Celeste (pushed to week 2) | View Following | Celeste (pushed to week 3) | Highlight Nearby Habit Events | Ken |
+| Filter Habit History by Comment | Celeste (pushed to week 2) | Add Location to Habit Event | Ken (pushed to week 3) | Sync Offline Changes | Andrew (pushed back to week 2) |
+| Request to Follow | Celeste (pushed to week 2) | View Habit Events on Map | Ken (pushed to week 3) | Wow Factor | Celeste |
+| Grant Follow Request | Celeste (pushed to week 2) | Habit Schedule | Andrew (pushed to week 2) | Demo Video | Tony |
 | Implement ElasticSearch Server | Andrew | Habit Stats | Andrew |  |  |
 
 ## User Stories:
