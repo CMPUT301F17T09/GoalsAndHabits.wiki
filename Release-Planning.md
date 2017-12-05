@@ -5,7 +5,7 @@
 * Some TextViews (Habit Status, Habit Schedule) Can become too long and go beyond the emulator/phone screen edge
 * Date picker dialogs are not restricted to the past and present, and users can add habit events for the future
 * Profile can become null and may result in app crashing
-* Days in between counts incorrectly. Counts one extra day.
+* Days in between counts incorrectly. Returns 1 for days in between two dates on the same day, should return 0.
 
 # Project Part 4:
 | Week 1 | Assigned To: | Week 2 | Assigned To: | Week 3 | Assigned To: |
